@@ -9,7 +9,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "cstjean.mobile.exercise4"
+        applicationId = "com.kevinpariseau.tictactoe"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
