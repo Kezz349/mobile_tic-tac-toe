@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Tic-Tac-Toe</string>
+    <string name="turnText">"PlayerTurnText"</string>
+    <string name="bouton_de_jeu">Bouton de jeu</string>
+    <string name="reset_game">Reinitialiser la partie</string>
+    <string name="player1_points">Player1 points</string>
+    <string name="player2_points">Player2 points</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
